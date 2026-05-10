@@ -1,0 +1,180 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+    color: #333;
+}
+
+/* --- LOGIN --- */
+.login-wrap {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+.login-box {
+    background: #fff;
+    padding: 30px;
+    width: 360px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+.login-box h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #1a3c6e;
+}
+
+/* --- LAYOUT --- */
+.wrapper { display: flex; min-height: 100vh; }
+
+.sidebar {
+    width: 220px;
+    background: #1a3c6e;
+    color: #fff;
+    flex-shrink: 0;
+}
+.sidebar h3 {
+    padding: 20px 15px 10px;
+    font-size: 14px;
+    border-bottom: 1px solid #2c5282;
+}
+.sidebar a {
+    display: block;
+    padding: 10px 15px;
+    color: #ccc;
+    text-decoration: none;
+    font-size: 14px;
+}
+.sidebar a:hover, .sidebar a.active {
+    background: #2c5282;
+    color: #fff;
+}
+
+.content {
+    flex: 1;
+    padding: 20px;
+}
+
+.topbar {
+    background: #fff;
+    padding: 12px 20px;
+    border-bottom: 1px solid #ddd;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.topbar h2 { font-size: 16px; color: #1a3c6e; }
+.topbar a  { font-size: 13px; color: #c00; text-decoration: none; }
+
+/* --- CARDS --- */
+.card {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+.card h3 {
+    font-size: 15px;
+    margin-bottom: 15px;
+    color: #1a3c6e;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 8px;
+}
+
+/* --- FORMS --- */
+label { display: block; font-size: 13px; margin-bottom: 4px; font-weight: bold; }
+input[type=text], input[type=email], input[type=password],
+input[type=number], select, textarea {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+input:focus, select:focus { outline: none; border-color: #1a3c6e; }
+
+.form-row { display: flex; gap: 15px; }
+.form-row > div { flex: 1; }
+
+/* --- BUTTONS --- */
+.btn {
+    display: inline-block;
+    padding: 7px 16px;
+    border: none;
+    border-radius: 4px;
+    font-size: 13px;
+    cursor: pointer;
+    text-decoration: none;
+    color: #fff;
+}
+.btn-blue   { background: #1a3c6e; }
+.btn-green  { background: #28a745; }
+.btn-red    { background: #dc3545; }
+.btn-orange { background: #fd7e14; }
+.btn-gray   { background: #6c757d; }
+.btn:hover  { opacity: 0.85; }
+
+/* --- TABLE --- */
+table { width: 100%; border-collapse: collapse; font-size: 13px; }
+th { background: #1a3c6e; color: #fff; padding: 9px 10px; text-align: left; }
+td { padding: 8px 10px; border-bottom: 1px solid #eee; }
+tr:hover td { background: #f9f9f9; }
+
+/* --- ALERTS --- */
+.msg-success { background: #d4edda; color: #155724; padding: 10px; border-radius: 4px; margin-bottom: 15px; }
+.msg-error   { background: #f8d7da; color: #721c24; padding: 10px; border-radius: 4px; margin-bottom: 15px; }
+
+/* --- STATS --- */
+.stats { display: flex; gap: 15px; margin-bottom: 20px; flex-wrap: wrap; }
+.stat-box {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-left: 4px solid #1a3c6e;
+    padding: 15px 20px;
+    flex: 1;
+    min-width: 130px;
+    border-radius: 4px;
+}
+.stat-box h4 { font-size: 22px; color: #1a3c6e; }
+.stat-box p  { font-size: 12px; color: #666; margin-top: 3px; }
+
+/* --- RESULT CARD --- */
+.result-info { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 15px; }
+.result-info div {
+    background: #f2f2f2;
+    padding: 8px 14px;
+    border-radius: 4px;
+    font-size: 13px;
+}
+.result-info div b { display: block; font-size: 11px; color: #666; }
+.summary-box {
+    background: #1a3c6e;
+    color: #fff;
+    padding: 15px 20px;
+    border-radius: 4px;
+    margin-top: 15px;
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+.summary-box div p { font-size: 11px; opacity: 0.8; }
+.summary-box div h3 { font-size: 20px; margin-top: 3px; }
+
+/* --- RESPONSIVE --- */
+@media (max-width: 700px) {
+    .wrapper { flex-direction: column; }
+    .sidebar { width: 100%; }
+    .form-row { flex-direction: column; }
+    .stats { flex-direction: column; }
+}
+
+/* --- PRINT --- */
+@media print {
+    .sidebar, .topbar, .btn, .no-print { display: none !important; }
+    .content { padding: 0; }
+    body { background: #fff; }
+}

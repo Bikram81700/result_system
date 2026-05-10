@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<results>
+  <result>
+    <roll_number>CS2021001</roll_number>
+    <student_name>Rahul Sharma</student_name>
+    <semester>6</semester>
+    <exam_year>2025</exam_year>
+    <subject_code>CS601</subject_code>
+    <subject_name>Artificial Intelligence</subject_name>
+    <marks_obtained>82</marks_obtained>
+    <max_marks>100</max_marks>
+    <grade>A</grade>
+  </result>
+</results>

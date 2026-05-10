@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<results>
+  <student>
+    <roll_number>BCA-001</roll_number>
+    <subject><code>CS301</code><internal>32</internal><external>55</external><semester>3</semester><academic_year>2025/2026</academic_year></subject>
+    <subject><code>CS302</code><internal>28</internal><external>48</external><semester>3</semester><academic_year>2025/2026</academic_year></subject>
+    <subject><code>CS303</code><internal>35</internal><external>58</external><semester>3</semester><academic_year>2025/2026</academic_year></subject>
+    <subject><code>MTH301</code><internal>25</internal><external>42</external><semester>3</semester><academic_year>2025/2026</academic_year></subject>
+    <subject><code>CS304</code><internal>38</internal><external>62</external><semester>3</semester><academic_year>2025/2026</academic_year></subject>
+  </student>
+  <student>
+    <roll_number>BCA-002</roll_number>
+    <subject><code>CS301</code><internal>20</internal><external>35</external><semester>3</semester><academic_year>2025/2026</academic_year></subject>
+    <subject><code>CS302</code><internal>22</internal><external>40</external><semester>3</semester><academic_year>2025/2026</academic_year></subject>
+    <subject><code>CS303</code><internal>18</internal><external>30</external><semester>3</semester><academic_year>2025/2026</academic_year></subject>
+    <subject><code>MTH301</code><internal>15</internal><external>28</external><semester>3</semester><academic_year>2025/2026</academic_year></subject>
+    <subject><code>CS304</code><internal>25</internal><external>45</external><semester>3</semester><academic_year>2025/2026</academic_year></subject>
+  </student>
+</results>
